@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 18% 9%;
+  --foreground: 210 20% 92%;
+  --surface: 220 16% 13%;
+  --border: 220 14% 20%;
+  --accent: 217 91% 60%;
+  --muted: 215 16% 47%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+/* Prose styles for markdown rendering */
+.prose-readme h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.75rem;
+  margin-top: 1.5rem;
+  border-bottom: 1px solid hsl(var(--border));
+  padding-bottom: 0.5rem;
+}
+
+.prose-readme h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid hsl(var(--border));
+  padding-bottom: 0.4rem;
+}
+
+.prose-readme h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.prose-readme p {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: hsl(var(--foreground) / 0.85);
+  margin-bottom: 1rem;
+}
+
+.prose-readme ul,
+.prose-readme ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.prose-readme li {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: hsl(var(--foreground) / 0.85);
+  margin-bottom: 0.25rem;
+}
+
+.prose-readme a {
+  color: hsl(var(--accent));
+  text-decoration: none;
+}
+
+.prose-readme a:hover {
+  text-decoration: underline;
+}
+
+.prose-readme code {
+  background: hsl(var(--surface));
+  border: 1px solid hsl(var(--border));
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+  font-family: var(--font-fira-code), monospace;
+  font-size: 0.85em;
+  color: hsl(var(--accent));
+}
+
+.prose-readme pre {
+  background: hsl(var(--surface));
+  border: 1px solid hsl(var(--border));
+  border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+  margin-bottom: 1rem;
+}
+
+.prose-readme pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  color: hsl(var(--foreground));
+}
+
+.prose-readme blockquote {
+  border-left: 3px solid hsl(var(--accent));
+  padding-left: 1rem;
+  color: hsl(var(--muted));
+  margin-bottom: 1rem;
+}
+
+.prose-readme hr {
+  border: none;
+  border-top: 1px solid hsl(var(--border));
+  margin: 2rem 0;
+}
+
+.prose-readme img {
+  max-width: 100%;
+  border-radius: 6px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.prose-readme table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+
+.prose-readme th,
+.prose-readme td {
+  border: 1px solid hsl(var(--border));
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+
+.prose-readme th {
+  background: hsl(var(--surface));
+  font-weight: 600;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 3px;
+}
